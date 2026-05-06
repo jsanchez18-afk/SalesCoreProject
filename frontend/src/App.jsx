@@ -13,7 +13,7 @@ const formatPrice = (price) => {
   }).format(num);
 };
 
-const API_URL = 'http://localhost:3000/products';
+const API_URL = 'http://localhost:3000/api/products';
 
 function App() {
   const [view, setView] = useState('products'); // products, cart, invoice, admin
